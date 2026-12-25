@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quivic - Event Management</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+    <div class="container navbar">
+
+      <div class="logo">
+        <img src="logo.png" alt="">
+        <h2>Quivic</h2>
+      </div>
+
+      <div class="menu" id="menu">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        
+        <a href="vendors.html">Vendors</a>
+        <a href="about.html">About Us</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="contact.html">Contact</a>
+      </div>
+<!-- MOBILE NAVBAR -->
+
+<div class="mobile-nav">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+      <div class="nav-btns">
+        <a href="login.html">
+<button class="btn login-btn">Login</button>
+</a>
+        <a href="booking.html">
+
+<button class="btn book-btn">
+Book Event
+</button>
+
+</a>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero fade-up">
+
+    <div class="container hero-wrapper">
+
+      <!-- LEFT -->
+
+      <div class="hero-left">
+
+        <div class="tag">
+          EVENTS EVERYWHERE, FOR EVERYONE
+        </div>
+
+        <h1>
+          Plan Any Event <br>
+          <span>Anywhere</span> <br>
+          Without Stress
+        </h1>
+
+        <p>
+          Quivic helps users organize events in cities and remote areas
+          with smart planning, local workers, and AI assistance in regional
+          languages.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="booking.html" class="primary-btn">
+Book Event
+</a>
+
+          <a href="services.html" class="secondary-btn">
+            Explore Services
+          </a>
+
+          <a href="jobs.html" class="secondary-btn">
+            Join As Worker
+          </a>
+          <button onclick="getMessage()" class="primary-btn">
+Connect Backend
+</button>
+
+<p id="backendMessage"></p>
+        </div>
+
+
+        <!-- FEATURES -->
+
+        <div class="features">
+
+          <div class="feature">
+            <i class="fa-solid fa-location-dot"></i>
+
+            <div>
+              <h4>Events Everywhere</h4>
+              <p>Access everywhere</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <i class="fa-solid fa-users"></i>
+
+            <div>
+              <h4>Local Support</h4>
+              <p>Workers from your area</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <i class="fa-solid fa-robot"></i>
+
+            <div>
+              <h4>AI Assistant</h4>
+              <p>Support in your language</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT -->
+
+      <div class="hero-right">
+
+        <div class="circle-bg"></div>
+
+        <img class="main-img"
+          src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=1200&auto=format&fit=crop"
+          alt="">
+
+        <div class="floating-card card1">
+          <img
+            src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?q=80&w=800&auto=format&fit=crop"
+            alt="">
+        </div>
+
+        <div class="floating-card card2">
+          <img
+            src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=800&auto=format&fit=crop"
+            alt="">
+        </div>
+              
+
+      </div>
+
+    </div>
+
+    <!-- STATS -->
+
+    <div class="container">
+
+      <div class="stats">
+
+        <div class="stat-box">
+          <i class="fa-regular fa-calendar"></i>
+          <h2>12,500+</h2>
+          <p>Events Planned</p>
+        </div>
+
+        <div class="stat-box">
+          <i class="fa-solid fa-users"></i>
+          <h2>25,000+</h2>
+          <p>Happy Customers</p>
+        </div>
+
+        <div class="stat-box">
+          <i class="fa-solid fa-location-dot"></i>
+          <h2>850+</h2>
+          <p>Cities & Villages</p>
+        </div>
+
+        <div class="stat-box">
+          <i class="fa-solid fa-user"></i>
+          <h2>15,000+</h2>
+          <p>Local Workers</p>
+        </div>
+
+      </div>
+
+    </div>
+<!-- EVENT MANAGERS -->
+
+<section class="event-managers">
+
+  <div class="container">
+
+    <div class="section-title">
+
+      <h2>Find & Compare Event Managers</h2>
+
+      <p>
+        Choose the best event manager for your special event
+      </p>
+
+    </div>
+
+    <div class="manager-grid">
+
+      <!-- CARD 1 -->
+
+      <div class="manager-card">
+
+        <img src="Planner2.png">
+
+        <h3>Dream Events</h3>
+
+        <span>Patna, Bihar</span>
+
+        <div class="rating">
+          ⭐ 4.8 (120 Reviews)
+        </div>
+
+        <p>8+ Years Experience</p>
+
+        <h2>₹75,000</h2>
+
+        <button class="primary-btn">
+          View Profile
+        </button>
+
+      </div>
+
+      <!-- CARD 2 -->
+
+      <div class="manager-card">
+
+        <img src="Planner1.png">
+
+        <h3>Perfect Planners</h3>
+
+        <span>Delhi, India</span>
+
+        <div class="rating">
+          ⭐ 4.6 (98 Reviews)
+        </div>
+
+        <p>6+ Years Experience</p>
+
+        <h2>₹55,000</h2>
+
+        <button class="primary-btn">
+          View Profile
+        </button>
+
+      </div>
+
+      <!-- CARD 3 -->
+
+      <div class="manager-card">
+
+        <img src="Planner3.png">
+
+        <h3>Elite Celebrations</h3>
+
+        <span>Bangalore</span>
+
+        <div class="rating">
+          ⭐ 4.9 (150 Reviews)
+        </div>
+
+        <p>10+ Years Experience</p>
+
+        <h2>₹1,25,000</h2>
+
+        <button class="primary-btn">
+          View Profile
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+  </section>
+  
+<script src="script.js"></script>
+
+
+<!-- AI ASSISTANT -->
+
+<section class="ai-section">
+
+<div class="container ai-box">
+
+<div>
+
+<h2>AI Event Assistant</h2>
+
+<p>
+Get smart suggestions for decoration,
+budget planning and event ideas
+in your regional language.
+</p>
+
+<button class="primary-btn">
+Start Planning
+</button>
+
+</div>
+
+<div>
+
+<img src="https://cdn-icons-png.flaticon.com/512/4712/4712027.png">
+
+</div>
+
+</div>
+
+</section>
+<!-- TESTIMONIALS -->
+
+<section class="testimonials fade-up">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>What Our Users Say</h2>
+
+<p>
+Trusted by thousands of customers and event planners across India.
+</p>
+
+</div>
+
+<div class="testimonial-grid">
+
+<!-- CARD 1 -->
+
+<div class="testimonial-card">
+
+<div class="testimonial-top">
+
+<img src="https://randomuser.me/api/portraits/women/44.jpg">
+
+<div>
+
+<h3>Priya Sharma</h3>
+
+<span>Wedding Client</span>
+
+</div>
+
+</div>
+
+<p>
+Quivic made our wedding planning extremely easy.
+The local support and vendor management were amazing.
+</p>
+
+<div class="stars">
+
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+
+</div>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="testimonial-card">
+
+<div class="testimonial-top">
+
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+
+<div>
+
+<h3>Rahul Verma</h3>
+
+<span>Corporate Event</span>
+
+</div>
+
+</div>
+
+<p>
+The dashboard and booking system helped us
+manage our company event smoothly and professionally.
+</p>
+
+<div class="stars">
+
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+
+</div>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="testimonial-card">
+
+<div class="testimonial-top">
+
+<img src="https://randomuser.me/api/portraits/women/68.jpg">
+
+<div>
+
+<h3>Anjali Singh</h3>
+
+<span>Birthday Event</span>
+
+</div>
+
+</div>
+
+<p>
+Very easy to use platform with excellent support.
+Loved the AI suggestions and budget planning features.
+</p>
+
+<div class="stars">
+
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+  <div class="container footer-container">
+
+    <!-- LEFT -->
+
+    <div class="footer-box">
+
+      <h2>Quivic</h2>
+
+      <p>
+        Events Everywhere, For Everyone.
+      </p>
+
+      <p>
+        Smart event management platform for cities,
+        villages and remote areas.
+      </p>
+
+      <div class="social-icons">
+
+        <a href="#">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- QUICK LINKS -->
+
+    <div class="footer-box">
+
+      <h3>Quick Links</h3>
+
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="vendors.html">Vendors</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+
+    </div>
+
+    <!-- SERVICES -->
+
+    <div class="footer-box">
+
+      <h3>Services</h3>
+
+      <a href="#">Wedding Events</a>
+      <a href="#">Corporate Events</a>
+      <a href="#">Birthday Parties</a>
+      <a href="#">Village Functions</a>
+      <a href="#">Music Concerts</a>
+
+    </div>
+
+    <!-- CONTACT -->
+
+    <div class="footer-box">
+
+      <h3>Contact Info</h3>
+
+      <p>
+        <i class="fa-solid fa-location-dot"></i>
+        Bihar, India
+      </p>
+
+      <p>
+        <i class="fa-solid fa-phone"></i>
+        +91 9876543210
+      </p>
+
+      <p>
+        <i class="fa-solid fa-envelope"></i>
+        quivic.events@gmail.com
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- BOTTOM -->
+
+  <div class="footer-bottom">
+
+    <p>
+      © 2026 Quivic. All Rights Reserved.
+    </p>
+
+  </div>
+
+</footer>
+</body>
+</html>

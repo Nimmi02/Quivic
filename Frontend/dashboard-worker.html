@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Worker Dashboard - Quivic
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- MOBILE MENU -->
+
+<div class="mobile-menu">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar" id="sidebar">
+
+<div class="dashboard-logo">
+
+<img src="logo.png">
+
+<h2>Worker Panel</h2>
+
+</div>
+
+<ul>
+
+<li class="active">
+
+<a href="dashboard-worker.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+<i class="fa-solid fa-list-check"></i>
+
+Tasks
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+<i class="fa-solid fa-location-dot"></i>
+
+Locations
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+<i class="fa-solid fa-camera"></i>
+
+Upload Proof
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+<i class="fa-solid fa-user-check"></i>
+
+Attendance
+
+</a>
+
+</li>
+
+</ul>
+
+<button id="logoutBtn" class="logout-btn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</button>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="dashboard-content">
+<section class="worker-tasks">
+
+<h2>Assigned Tasks</h2>
+
+<div id="workerTasksContainer">
+
+</div>
+
+</section>
+<h1>
+Worker Dashboard 🛠️
+</h1>
+
+<div class="analytics-box">
+
+<div class="card">
+
+<h2>5</h2>
+
+<p>Assigned Tasks</p>
+
+</div>
+
+<div class="card">
+
+<h2>2</h2>
+
+<p>Completed Tasks</p>
+
+</div>
+
+<div class="card">
+
+<h2>3</h2>
+
+<p>Pending Tasks</p>
+
+</div>
+
+</div>
+
+<div class="events-table">
+
+<div class="table-header">
+
+<div>Task</div>
+<div>Location</div>
+<div>Status</div>
+<div>Deadline</div>
+
+</div>
+
+<div class="booking-row">
+
+<div>Stage Decoration</div>
+
+<div>Patna</div>
+
+<div>
+
+<span class="status confirmed">
+
+In Progress
+
+</span>
+
+</div>
+
+<div>20 May</div>
+
+</div>
+
+<div class="booking-row">
+
+<div>Lighting Setup</div>
+
+<div>Delhi</div>
+
+<div>
+
+<span class="status pending">
+
+Pending
+
+</span>
+
+</div>
+
+<div>22 May</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+
+securePage("worker");
+
+</script>
+
+</body>
+
+</html>

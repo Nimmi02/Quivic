@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Admin Dashboard - Quivic
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+<body>
+<div class="dashboard">
+
+<!-- MOBILE MENU -->
+
+<div class="mobile-menu">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+<div class="sidebar" id="sidebar">
+<div class="dashboard-logo">
+
+<img src="logo.png">
+
+<h2>Quivic Admin</h2>
+
+</div>
+
+<ul>
+
+<li class="active">
+
+<a href="dashboard-admin.html">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="bookings-admin.html">
+
+<i class="fa-solid fa-calendar"></i>
+
+Bookings
+
+</a>
+
+</li>
+
+<li>
+
+<a href="users-admin.html">
+
+<i class="fa-solid fa-users"></i>
+
+Users
+
+</a>
+
+</li>
+
+<li>
+
+<a href="managers-admin.html">
+
+<i class="fa-solid fa-user-tie"></i>
+
+Managers
+
+</a>
+
+</li>
+
+<li>
+
+<a href="workers-admin.html">
+
+<i class="fa-solid fa-hammer"></i>
+
+Workers
+
+</a>
+
+</li>
+
+<li>
+
+<a href="analytics-admin.html">
+
+<i class="fa-solid fa-chart-pie"></i>
+
+Analytics
+
+</a>
+
+</li>
+
+</ul>
+<button id="logoutBtn" class="logout-btn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</button>
+</div>
+
+<div class="dashboard-content">
+
+<h1>Admin Dashboard 👑</h1>
+
+<div class="analytics-box">
+
+<div class="card">
+
+<h2 id="totalBookings">0</h2>
+
+<p>Total Bookings</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="totalUsers">0</h2>
+
+<p>Total Users</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="totalRevenue">₹0</h2>
+
+<p>Total Revenue</p>
+
+</div>
+
+</div>
+
+<div class="filter-buttons">
+
+<button onclick="filterBookings('All')">
+All
+</button>
+
+<button onclick="filterBookings('Pending')">
+Pending
+</button>
+
+<button onclick="filterBookings('Confirmed')">
+Confirmed
+</button>
+
+<button onclick="filterBookings('Completed')">
+Completed
+</button>
+
+<button onclick="filterBookings('Cancelled')">
+Cancelled
+</button>
+
+</div>
+
+<select id="sortBookings" onchange="loadBookings()">
+
+<option value="latest">
+Latest Events
+</option>
+
+<option value="oldest">
+Oldest Events
+</option>
+
+<option value="highBudget">
+Highest Budget
+</option>
+
+<option value="lowBudget">
+Lowest Budget
+</option>
+
+</select>
+
+<button
+class="export-btn"
+onclick="exportBookings()"
+>
+
+Export Bookings
+
+</button>
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search Events..."
+onkeyup="searchBookings()"
+>
+
+<div class="events-table">
+
+<div class="table-header">
+
+<div>Event</div>
+<div>Date</div>
+<div>Budget</div>
+<div>Status</div>
+
+</div>
+
+<div id="bookingsContainer">
+
+</div>
+
+</div>
+
+<div class="chart-section">
+
+<h2>Bookings Analytics</h2>
+
+<canvas id="bookingChart"></canvas>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="script.js"></script>
+
+<script>
+
+securePage("admin");
+</script>
+
+</body> 
+</html>

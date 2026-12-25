@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Uploads Worker - Quivic
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<div class="mobile-menu">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar" id="sidebar">
+
+<div class="dashboard-logo">
+
+<img src="logo.png">
+
+<h2>Quivic Worker</h2>
+
+</div>
+
+<ul>
+
+<li>
+
+<a href="dashboard-worker.html">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="tasks-worker.html">
+
+<i class="fa-solid fa-list-check"></i>
+
+Tasks
+
+</a>
+
+</li>
+
+<li>
+
+<a href="attendance-worker.html">
+
+<i class="fa-solid fa-user-check"></i>
+
+Attendance
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="uploads-worker.html">
+
+<i class="fa-solid fa-cloud-arrow-up"></i>
+
+Uploads
+
+</a>
+
+</li>
+
+<li>
+
+<a href="locations-worker.html">
+
+<i class="fa-solid fa-location-dot"></i>
+
+Locations
+
+</a>
+
+</li>
+
+</ul>
+
+<button id="logoutBtn" class="logout-btn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</button>
+
+</div>
+
+<!-- CONTENT -->
+
+<div class="dashboard-content">
+
+<div class="page-heading">
+
+<h1>
+Work Upload Center 📤
+</h1>
+
+<p>
+
+Upload work completion proofs and operational updates.
+
+</p>
+
+</div>
+
+<div class="upload-container">
+
+<div class="upload-card">
+
+<h2>
+Upload Work Proof
+</h2>
+
+<input
+type="text"
+id="uploadTitle"
+placeholder="Enter work title">
+
+<textarea
+id="uploadDescription"
+placeholder="Describe completed work">
+
+</textarea>
+
+<button
+class="upload-btn"
+onclick="uploadWorkProof()">
+
+Submit Upload
+
+</button>
+
+</div>
+
+<div class="upload-history">
+
+<h2>
+Recent Uploads
+</h2>
+
+<div id="uploadHistoryContainer">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+
+protectDashboard("worker");
+
+loadUploadHistory();
+
+</script>
+
+</body>
+
+</html>

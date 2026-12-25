@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+User Profile - Quivic
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<div class="mobile-menu">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar" id="sidebar">
+
+<div class="dashboard-logo">
+
+<img src="logo.png">
+
+<h2>Quivic User</h2>
+
+</div>
+
+<ul>
+
+<li>
+
+<a href="dashboard-user.html">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="my-events.html">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+My Events
+
+</a>
+
+</li>
+
+<li>
+
+<a href="budget-user.html">
+
+<i class="fa-solid fa-wallet"></i>
+
+Budget
+
+</a>
+
+</li>
+
+<li>
+
+<a href="messages-user.html">
+
+<i class="fa-solid fa-comments"></i>
+
+Messages
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="profile-user.html">
+
+<i class="fa-solid fa-user"></i>
+
+Profile
+
+</a>
+
+</li>
+
+</ul>
+
+<button id="logoutBtn" class="logout-btn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</button>
+
+</div>
+
+<!-- CONTENT -->
+
+<div class="dashboard-content">
+
+<div class="page-heading">
+
+<h1>
+My Profile 👤
+</h1>
+
+<p>
+
+Manage your personal details and event preferences.
+
+</p>
+
+</div>
+
+<div class="profile-container">
+
+<div class="profile-card">
+
+<div class="profile-avatar">
+
+<i class="fa-solid fa-user"></i>
+
+</div>
+
+<h2 id="profileName">
+User
+</h2>
+
+<p id="profileEmail">
+email@gmail.com
+</p>
+
+</div>
+
+<div class="profile-form">
+
+<div class="profile-input-group">
+
+<label>
+Full Name
+</label>
+
+<input
+type="text"
+id="editName"
+placeholder="Enter name">
+
+</div>
+
+<div class="profile-input-group">
+
+<label>
+Phone Number
+</label>
+
+<input
+type="text"
+id="editPhone"
+placeholder="Enter phone">
+
+</div>
+
+<div class="profile-input-group">
+
+<label>
+City
+</label>
+
+<input
+type="text"
+id="editCity"
+placeholder="Enter city">
+
+</div>
+
+<div class="profile-input-group">
+
+<label>
+Preferred Budget
+</label>
+
+<input
+type="number"
+id="editBudget"
+placeholder="Enter preferred budget">
+
+</div>
+
+<button
+class="save-profile-btn"
+onclick="saveUserProfile()">
+
+Save Profile
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+
+protectDashboard("user");
+
+loadUserProfile();
+
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Users Admin - Quivic
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- MOBILE MENU -->
+
+<div class="mobile-menu">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar" id="sidebar">
+
+<div class="dashboard-logo">
+
+<img src="logo.png">
+
+<h2>Quivic Admin</h2>
+
+</div>
+
+<ul>
+
+<li>
+
+<a href="dashboard-admin.html">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="bookings-admin.html">
+
+<i class="fa-solid fa-calendar"></i>
+
+Bookings
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="users-admin.html">
+
+<i class="fa-solid fa-users"></i>
+
+Users
+
+</a>
+
+</li>
+
+<li>
+
+<a href="managers-admin.html">
+
+<i class="fa-solid fa-user-tie"></i>
+
+Event Managers
+
+</a>
+
+</li>
+
+<li>
+
+<a href="workers-admin.html">
+
+<i class="fa-solid fa-hammer"></i>
+
+Workers
+
+</a>
+
+</li>
+
+<li>
+
+<a href="analytics-admin.html">
+
+<i class="fa-solid fa-chart-pie"></i>
+
+Analytics
+
+</a>
+
+</li>
+
+</ul>
+
+<button id="logoutBtn" class="logout-btn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</button>
+
+</div>
+
+<!-- CONTENT -->
+
+<div class="dashboard-content">
+
+<h1>
+Users Management 👥
+</h1>
+
+<div class="analytics-box">
+
+<div class="card">
+
+<h2 id="totalUsers">
+0
+</h2>
+
+<p>
+Platform Users
+</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="managerCount">
+0
+</h2>
+
+<p>
+Event Managers
+</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="workerCount">
+0
+</h2>
+
+<p>
+Workers
+</p>
+
+</div>
+
+</div>
+
+<input
+type="text"
+id="userSearch"
+placeholder="Search Users..."
+>
+
+<div class="events-table">
+
+<div class="table-header">
+
+<div>Name</div>
+<div>Email</div>
+<div>Role</div>
+<div>Action</div>
+
+</div>
+
+<div id="usersContainer">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+
+protectDashboard("admin");
+
+</script>
+
+</body>
+
+</html>

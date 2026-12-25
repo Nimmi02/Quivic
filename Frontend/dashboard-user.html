@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>User Dashboard - Quivic</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+<!-- PAGE LOADER -->
+
+<div id="pageLoader">
+
+<div class="loader-ring"></div>
+
+<h2>
+
+Loading Quivic...
+
+</h2>
+
+</div>
+<!-- SIDEBAR -->
+
+<div class="dashboard">
+
+<div class="sidebar" id="sidebar">
+
+<div class="dashboard-logo">
+
+<img src="logo.png">
+
+<h2>Quivic</h2>
+
+</div>
+
+<ul>
+
+<li class="active">
+
+<a href="dashboard-user.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="my-events.html">
+
+<i class="fa-solid fa-calendar"></i>
+
+My Events
+
+</a>
+
+</li>
+
+<li>
+
+<a href="budget-user.html">
+
+<i class="fa-solid fa-wallet"></i>
+
+Budget
+
+</a>
+
+</li>
+
+<li>
+
+<a href="messages-user.html">
+
+<i class="fa-solid fa-message"></i>
+
+Messages
+
+</a>
+
+</li>
+
+<li>
+
+<a href="profile-user.html">
+
+<i class="fa-solid fa-user"></i>
+
+Profile
+
+</a>
+
+</li>
+
+</ul>
+<button id="logoutBtn" class="logout-btn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</button>
+</div>
+
+
+<!-- MOBILE MENU -->
+
+<div class="mobile-menu">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+<div class="dashboard-content">
+
+<div class="dashboard-top">
+
+<h1 id="welcomeText">
+Welcome Back 👋
+</h1>
+<div class="notification-bell">
+
+<i class="fa-solid fa-bell"></i>
+
+<span id="notificationCount">
+
+3
+
+</span>
+
+</div>
+<div class="dashboard-actions">
+
+<button
+id="themeToggle"
+class="theme-btn"
+>
+
+🌙 Dark Mode
+
+</button>
+
+<a href="booking.html">
+
+<button class="quick-action-btn">
+
+<i class="fa-solid fa-plus"></i>
+
+Book Event
+
+</button>
+
+</a>
+
+<a href="my-events.html">
+
+<button class="quick-action-btn">
+
+<i class="fa-solid fa-calendar"></i>
+
+My Events
+
+</button>
+
+</a>
+
+</div>
+
+<p class="dashboard-subtitle">
+
+Manage your events and bookings easily.
+
+</p>
+<div class="live-status">
+
+<div class="live-dot"></div>
+
+System Active
+
+</div>
+</div>
+
+<!-- STATS -->
+
+<div class="dashboard-stats">
+
+<div class="dashboard-card">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+<h2 id="dashboardBookings">0</h2>
+
+<p>Events Booked</p>
+
+</div>
+
+<div class="dashboard-card">
+
+<i class="fa-solid fa-wallet"></i>
+
+<h2 id="dashboardRevenue">₹0</h2>
+
+<p>Total Budget</p>
+
+</div>
+
+<div class="dashboard-card">
+
+<i class="fa-solid fa-clock"></i>
+<h2 id="dashboardUpcoming">0</h2>
+
+<p>Upcoming Events</p>
+</div>
+</div>
+<!-- UPCOMING EVENTS -->
+
+<div class="upcoming-events">
+
+<div class="section-heading">
+
+<h2>Upcoming Events</h2>
+<div class="filter-buttons">
+<select id="sortBookings" onchange="loadBookings()">
+
+<option value="latest">
+Latest Events
+</option>
+
+<option value="oldest">
+Oldest Events
+</option>
+
+<option value="highBudget">
+Highest Budget
+</option>
+
+<option value="lowBudget">
+Lowest Budget
+</option>
+
+</select>
+
+
+
+
+</div>
+<input
+type="text"
+id="searchInput"
+placeholder="Search Events..."
+onkeyup="searchBookings()"
+>
+<select
+id="statusFilter"
+onchange="loadBookings()"
+>
+
+<option value="All">
+
+All Status
+
+</option>
+
+<option value="Pending">
+
+Pending
+
+</option>
+
+<option value="Confirmed">
+
+Confirmed
+
+</option>
+
+<option value="Completed">
+
+Completed
+
+</option>
+
+<option value="Cancelled">
+
+Cancelled
+
+</option>
+
+</select>
+<button class="primary-btn">
+View All
+</button>
+
+</div>
+
+<div class="events-table">
+
+<div class="table-header">
+
+<div>Event</div>
+<div>Date</div>
+<div>Budget</div>
+<div>Status</div>
+
+</div>
+
+<div id="bookingsContainer">
+
+</div>
+</div>
+<!-- LIVE ACTIVITY -->
+
+<div class="activity-section">
+
+<div class="section-heading">
+
+<h2>
+
+Recent Activity
+
+</h2>
+
+</div>
+
+<div id="activityFeed">
+
+<div class="activity-card">
+
+<div class="activity-icon">
+
+<i class="fa-solid fa-check"></i>
+
+</div>
+
+<div class="activity-content">
+
+<h3>
+Event Booking Active
+</h3>
+
+<p>
+Your dashboard is successfully connected.
+</p>
+
+<span>
+Just Now
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<script>
+
+const token = localStorage.getItem("token");
+
+if(!token){
+
+    alert("Please login first");
+
+    window.location.href = "login.html";
+
+}
+
+</script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+<script>
+securePage("user");
+loadActivityFeed();
+</script>
+
+</body>
+
+</html>

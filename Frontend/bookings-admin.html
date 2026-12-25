@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Bookings Admin - Quivic
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- MOBILE MENU -->
+
+<div class="mobile-menu">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar" id="sidebar">
+
+<div class="dashboard-logo">
+
+<img src="logo.png">
+
+<h2>Quivic Admin</h2>
+
+</div>
+
+<ul>
+
+<li>
+
+<a href="dashboard-admin.html">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="bookings-admin.html">
+
+<i class="fa-solid fa-calendar"></i>
+
+Bookings
+
+</a>
+
+</li>
+
+<li>
+
+<a href="users-admin.html">
+
+<i class="fa-solid fa-users"></i>
+
+Users
+
+</a>
+
+</li>
+
+<li>
+
+<a href="managers-admin.html">
+
+<i class="fa-solid fa-user-tie"></i>
+
+Managers
+
+</a>
+
+</li>
+
+<li>
+
+<a href="workers-admin.html">
+
+<i class="fa-solid fa-hammer"></i>
+
+Workers
+
+</a>
+
+</li>
+
+<li>
+
+<a href="analytics-admin.html">
+
+<i class="fa-solid fa-chart-pie"></i>
+
+Analytics
+
+</a>
+
+</li>
+
+</ul>
+
+<button id="logoutBtn" class="logout-btn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</button>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="dashboard-content">
+
+<h1>
+Bookings Management 📋
+</h1>
+
+<div class="top-controls">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search Events..."
+onkeyup="searchBookings()"
+>
+
+<select
+id="sortBookings"
+onchange="loadBookings()"
+>
+
+<option value="latest">
+Latest Events
+</option>
+
+<option value="oldest">
+Oldest Events
+</option>
+
+<option value="highBudget">
+Highest Budget
+</option>
+
+<option value="lowBudget">
+Lowest Budget
+</option>
+
+</select>
+
+</div>
+
+<div class="filter-buttons">
+
+<button onclick="filterBookings('All')">
+All
+</button>
+
+<button onclick="filterBookings('Pending')">
+Pending
+</button>
+
+<button onclick="filterBookings('Confirmed')">
+Confirmed
+</button>
+
+<button onclick="filterBookings('Completed')">
+Completed
+</button>
+
+<button onclick="filterBookings('Cancelled')">
+Cancelled
+</button>
+
+</div>
+
+<div class="events-table">
+
+<div class="table-header">
+
+<div>Event</div>
+<div>Date</div>
+<div>Budget</div>
+<div>Status</div>
+
+</div>
+
+<div id="bookingsContainer">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+
+protectDashboard("admin");
+
+</script>
+
+</body>
+
+</html>

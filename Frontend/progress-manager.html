@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Progress Manager - Quivic
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<div class="mobile-menu">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar" id="sidebar">
+
+<div class="dashboard-logo">
+
+<img src="logo.png">
+
+<h2>Event Manager</h2>
+
+</div>
+
+<ul>
+
+<li>
+
+<a href="dashboard-manager.html">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="bookings-manager.html">
+
+<i class="fa-solid fa-calendar"></i>
+
+Assigned Events
+
+</a>
+
+</li>
+
+<li>
+
+<a href="workers-manager.html">
+
+<i class="fa-solid fa-users-gear"></i>
+
+Workers
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="progress-manager.html">
+
+<i class="fa-solid fa-bars-progress"></i>
+
+Progress
+
+</a>
+
+</li>
+
+<li>
+
+<a href="quotations-manager.html">
+
+<i class="fa-solid fa-file-invoice"></i>
+
+Quotations
+
+</a>
+
+</li>
+
+<li>
+
+<a href="messages-manager.html">
+
+<i class="fa-solid fa-comments"></i>
+
+Messages
+
+</a>
+
+</li>
+
+</ul>
+
+<button id="logoutBtn" class="logout-btn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</button>
+
+</div>
+
+<!-- CONTENT -->
+
+<div class="dashboard-content">
+
+<div class="page-heading">
+
+<h1>
+Event Progress Tracking 📈
+</h1>
+
+<p>
+
+Track live completion progress of your assigned events.
+
+</p>
+
+</div>
+
+<div id="progressContainer"
+class="progress-grid">
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+
+protectDashboard("manager");
+
+loadProgressManager();
+
+</script>
+
+</body>
+
+</html>

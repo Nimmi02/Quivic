@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Manager Dashboard - Quivic
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+<body>
+<body>
+
+<div class="dashboard">
+
+<!-- MOBILE MENU -->
+
+<div class="mobile-menu">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar" id="sidebar">
+
+<div class="dashboard-logo">
+
+<img src="logo.png">
+
+<h2>Manager Panel</h2>
+
+</div>
+
+<ul>
+
+<li class="active">
+
+<a href="dashboard-manager.html">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+<i class="fa-solid fa-calendar"></i>
+
+Assigned Events
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+<i class="fa-solid fa-users"></i>
+
+Workers
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+<i class="fa-solid fa-file-invoice"></i>
+
+Quotations
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+<i class="fa-solid fa-chart-pie"></i>
+
+Progress
+
+</a>
+
+</li>
+
+</ul>
+
+<button id="logoutBtn" class="logout-btn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</button>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="dashboard-content">
+<section class="manager-overview">
+
+<div class="overview-card">
+
+<h2 id="managerTotalEvents">0</h2>
+
+<p>Total Assigned Events</p>
+
+</div>
+
+<div class="overview-card">
+
+<h2 id="managerPendingEvents">0</h2>
+
+<p>Pending Events</p>
+
+</div>
+
+<div class="overview-card">
+
+<h2 id="managerCompletedEvents">0</h2>
+
+<p>Completed Events</p>
+
+</div>
+
+</section>
+
+<section class="manager-bookings">
+
+<div class="section-header">
+
+<h2>Assigned Events</h2>
+
+</div>
+
+<div class="booking-table">
+
+<div class="booking-header">
+
+<div>Event</div>
+
+<div>Date</div>
+
+<div>Budget</div>
+
+<div>Status</div>
+
+</div>
+
+<div id="managerBookingsContainer">
+
+</div>
+
+</div>
+
+</section>
+<h1>
+Manager Dashboard 📋
+</h1>
+
+<div class="analytics-box">
+
+<div class="card">
+
+<h2>12</h2>
+
+<p>Assigned Events</p>
+
+</div>
+
+<div class="card">
+
+<h2>28</h2>
+
+<p>Total Workers</p>
+
+</div>
+
+<div class="card">
+
+<h2>8</h2>
+
+<p>Pending Tasks</p>
+
+</div>
+
+</div>
+
+<div class="events-table">
+
+<div class="table-header">
+
+<div>Event</div>
+<div>Date</div>
+<div>Budget</div>
+<div>Status</div>
+
+</div>
+
+<div class="booking-row">
+
+<div>Wedding Event</div>
+
+<div>2026-08-20</div>
+
+<div>₹120000</div>
+
+<div>
+
+<span class="status confirmed">
+
+Confirmed
+
+</span>
+
+</div>
+
+</div>
+
+<div class="booking-row">
+
+<div>Corporate Meetup</div>
+
+<div>2026-07-11</div>
+
+<div>₹85000</div>
+
+<div>
+
+<span class="status pending">
+
+Pending
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+
+securePage("manager");
+
+</script>
+</body>
+</html>
